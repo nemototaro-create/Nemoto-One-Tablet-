@@ -1,0 +1,5 @@
+(footprint "BAT_LiPo_1S_60x90" (version 20241229) (generator "genfp") (layer "F.Cu") (descr "Space for a 1-cell LiPo pack up to 60x90x6.5 mm, beside the board, behind the display") (attr exclude_from_pos_files)
+(property "Reference" "REF**" (at 0 -20 0) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
+(property "Value" "BAT_LiPo_1S_60x90" (at 0 20 0) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
+(fp_rect (start -30.0 -45.0) (end 30.0 45.0) (stroke (width 0.1) (type solid)) (fill no) (layer "Dwgs.User"))
+(model "${KIPRJMOD}/lib/3d/battery.wrl" (offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0))))

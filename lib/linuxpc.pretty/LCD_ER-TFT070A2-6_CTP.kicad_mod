@@ -1,0 +1,6 @@
+(footprint "LCD_ER-TFT070A2-6_CTP" (version 20241229) (generator "genfp") (layer "F.Cu") (descr "EastRising ER-TFT070A2-6 7in 1024x600 with capacitive touch ER-TPC070-6, fixed 3.0 mm above the board") (attr exclude_from_pos_files)
+(property "Reference" "REF**" (at 0 -35 0) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
+(property "Value" "LCD_ER-TFT070A2-6_CTP" (at 0 35 0) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
+(fp_rect (start -82.45 -50.0) (end 82.45 50.0) (stroke (width 0.1) (type solid)) (fill no) (layer "Dwgs.User"))
+(fp_rect (start -78.88000000000001 -45.25) (end 75.3344 40.67) (stroke (width 0.1) (type solid)) (fill no) (layer "Dwgs.User"))
+(model "${KIPRJMOD}/lib/3d/lcd70.wrl" (offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0))))
